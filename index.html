@@ -46,6 +46,7 @@
     .gallery{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:210px 210px;gap:14px}.gallery div{border-radius:17px;background-size:cover;background-position:center;overflow:hidden;position:relative}.gallery div:first-child{grid-row:span 2;background-image:url('images/temple.jpg')}.gallery div:nth-child(2){background-image:url('https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=80')}.gallery div:nth-child(3){background-image:url('https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80')}.gallery div:nth-child(4){background-image:url('https://images.unsplash.com/photo-1604608672516-4d5b8b3b6a6d?auto=format&fit=crop&w=800&q=80')}.gallery div:nth-child(5){background-image:url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80')}
     .gallery div:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#0008)}
 
+    .donor-wrap{max-width:850px;margin:auto;display:grid;gap:12px}.donor-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:18px 22px;background:#fff;border:1px solid #eee5d6;border-radius:14px;box-shadow:0 8px 24px #47361b08}.donor-row strong{display:block;color:#253247}.donor-row small{color:#778195;display:block;margin-top:5px}.donor-amount{font-weight:800;color:#94651e;white-space:nowrap}.donor-empty{text-align:center;padding:24px;background:#fff;border-radius:14px;color:#697386}
     .live-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
     .live-card{background:#1b2b42;border:1px solid var(--line);border-radius:18px;padding:24px;color:#fff}
     .live-card h3{color:var(--gold2);margin:0 0 12px}
@@ -64,6 +65,13 @@
     .floating{position:fixed;right:20px;bottom:20px;z-index:10;background:var(--gold);color:#172235;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:21px;box-shadow:0 8px 25px #0004}
     @media(max-width:850px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#101b2b;padding:22px 5%;flex-direction:column;align-items:flex-start;border-top:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.about-grid,.contact-wrap{grid-template-columns:1fr}.feature-grid,.notice-grid{grid-template-columns:1fr 1fr}.hero{min-height:600px}.gallery{grid-template-rows:170px 170px}}
     @media(max-width:560px){.topbar .container{justify-content:center;text-align:center}.brand strong{font-size:15px}.brand small{font-size:10px}.seal{width:42px;height:42px}.hero{min-height:620px}.hero-content{padding:75px 0 115px}.hero p{font-size:15px}.stats{grid-template-columns:1fr;transform:translateY(-25px)}.stat{border-right:0;border-bottom:1px solid var(--line);padding:16px}.stat:last-child{border:0}.section{padding:65px 0}.feature-grid,.notice-grid{grid-template-columns:1fr}.temple-photo{min-height:320px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px}.gallery div:first-child{grid-row:span 2}.gallery div:last-child{display:none}.footer-inner{justify-content:center;text-align:center}}
+      .home-photo-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+    .home-photo-card{margin:0;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 24px #18283b12}
+    .home-photo-card img{display:block;width:100%;height:180px;object-fit:cover}
+    .home-photo-card figcaption{padding:10px 12px;font-size:13px;color:#465267;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .home-photo-empty{grid-column:1/-1;text-align:center;color:#697386;padding:24px}
+    @media(max-width:850px){.home-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:560px){.home-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-photo-card img{height:145px}}
   </style>
 </head>
 <body>
@@ -72,7 +80,7 @@
     <div class="container nav">
       <a class="brand" href="#home"><span class="seal">ॐ</span><span><strong>पशुपति मन्दिर धादिङ</strong><small>PASHUPATI TEMPLE · DHADING</small></span></a>
       <nav id="nav">
-        <a href="#home">गृहपृष्ठ</a><a href="#about">मन्दिर परिचय</a><a href="#services">धार्मिक सेवा</a><a href="#bhajan-live">भजन तथा Live</a><a href="#notices">सूचना</a><a href="#gallery">ग्यालरी</a><a href="#contact">सम्पर्क</a>
+        <a href="#home">गृहपृष्ठ</a><a href="#about">मन्दिर परिचय</a><a href="#services">धार्मिक सेवा</a><a href="#bhajan-live">भजन तथा Live</a><a href="#notices">सूचना</a><a href="#donors">दानदाता</a><a href="#gallery">ग्यालरी</a><a href="#contact">सम्पर्क</a>
         <a class="nav-cta" href="#contact">सम्पर्क गर्नुहोस्</a>
       </nav>
       <button class="menu" id="menu" aria-label="मेनु खोल्नुहोस्">☰</button>
@@ -88,6 +96,13 @@
         <div class="actions"><a class="btn btn-gold" href="#about">मन्दिरको परिचय</a><a class="btn btn-outline" href="#gallery">फोटोहरू हेर्नुहोस्</a></div>
         <div class="hero-note"><span>✦ धार्मिक तथा सांस्कृतिक धरोहर</span><span>✦ भक्तजनको साझा आस्थास्थल</span></div>
       </div></div>
+    </section>
+
+    <section class="section cream" id="homeLatestPhotos">
+      <div class="container">
+        <div class="section-head"><div class="kicker">नयाँ तस्बिरहरू</div><h2>मन्दिरका ताजा झलकहरू</h2><p>Admin बाट अपलोड गरिएका पछिल्ला फोटोहरू यहाँ स्वतः देखिनेछन्।</p></div>
+        <div class="home-photo-grid" id="homePhotoGrid"><p class="home-photo-empty">नयाँ फोटोहरू चाँडै यहाँ देखिनेछन्।</p></div>
+      </div>
     </section>
 
     <section class="intro">
@@ -173,6 +188,14 @@
       </div>
     </section>
 
+
+    <section class="section cream" id="donors">
+      <div class="container">
+        <div class="section-head"><div class="kicker">सेवा र सहयोग</div><h2>दानदाता तथा सहयोगीहरूको नामावली</h2><p>मन्दिरको संरक्षण, पूजा तथा धार्मिक गतिविधिमा सहयोग गर्नुहुने सम्पूर्ण दाताहरूप्रति हार्दिक धन्यवाद।</p></div>
+        <div class="donor-wrap" id="donorList"><p style="text-align:center;color:#697386">दानदाताहरूको विवरण लोड हुँदैछ…</p></div>
+      </div>
+    </section>
+
     <section class="section" id="gallery">
       <div class="container">
         <div class="section-head"><div class="kicker">दृश्य सम्झना</div><h2>फोटो तथा भिडियो ग्यालरी</h2><p>मन्दिरका वास्तविक फोटो, जात्रा, पूजा तथा सांस्कृतिक कार्यक्रमका तस्बिरहरू यहाँ राख्नुहोस्।</p></div>
@@ -206,7 +229,21 @@
   </script>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script>
-  (async()=>{const c=window.PASHUPATI_CONFIG||{};if(!c.supabaseUrl?.startsWith('https://')||!c.supabaseAnonKey||c.supabaseAnonKey.includes('YOUR_')||!window.supabase)return;try{const db=window.supabase.createClient(c.supabaseUrl,c.supabaseAnonKey);const {data,error}=await db.from('temple_posts').select('*').order('created_at',{ascending:false});if(error||!data)return;const notices=data.filter(x=>x.kind==='notice'||x.kind==='event');if(notices.length){const grid=document.querySelector('#notices .notice-grid');grid.innerHTML='';notices.forEach(p=>{const a=document.createElement('article');a.className='notice';const date=document.createElement('span');date.className='date';date.textContent=p.kind==='event'?'कार्यक्रम':'मन्दिर सूचना';const h=document.createElement('h3');h.textContent=p.title;const para=document.createElement('p');para.textContent=p.body||'';a.append(date,h,para);grid.append(a)})}const photos=data.filter(x=>x.kind==='photo'&&x.media_url);if(photos.length){const g=document.querySelector('.gallery');g.innerHTML='';photos.forEach(p=>{const d=document.createElement('div');d.style.backgroundImage='url("'+p.media_url.replaceAll('"','')+'")';d.title=p.title;g.append(d)})}}catch(e){console.warn('Dynamic temple content unavailable',e)}})();
+  (async()=>{const c=window.PASHUPATI_CONFIG||{};if(!c.supabaseUrl?.startsWith('https://')||!c.supabaseAnonKey||c.supabaseAnonKey.includes('YOUR_')||!window.supabase)return;try{const db=window.supabase.createClient(c.supabaseUrl,c.supabaseAnonKey);const {data,error}=await db.from('temple_posts').select('*').order('created_at',{ascending:false});if(error||!data)return;const {data:donors, error:donorError}=await db.from('temple_donors').select('*').order('created_at',{ascending:false});const donorBox=document.getElementById('donorList');if(donorBox){donorBox.innerHTML='';if(!donorError&&donors&&donors.length){donors.forEach(d=>{const row=document.createElement('div');row.className='donor-row';const info=document.createElement('div');const name=document.createElement('strong');name.textContent=d.name;info.append(name);if(d.dedication){const note=document.createElement('small');note.textContent=d.dedication;info.append(note)}const amount=document.createElement('div');amount.className='donor-amount';amount.textContent=d.amount?('रु. '+Number(d.amount).toLocaleString('ne-NP')):'हार्दिक धन्यवाद';row.append(info,amount);donorBox.append(row)})}else{donorBox.innerHTML='<div class="donor-empty">दानदाता विवरण चाँडै अद्यावधिक गरिनेछ।</div>'}}const notices=data.filter(x=>x.kind==='notice'||x.kind==='event');if(notices.length){const grid=document.querySelector('#notices .notice-grid');grid.innerHTML='';notices.forEach(p=>{const a=document.createElement('article');a.className='notice';const date=document.createElement('span');date.className='date';date.textContent=p.kind==='event'?'कार्यक्रम':'मन्दिर सूचना';const h=document.createElement('h3');h.textContent=p.title;const para=document.createElement('p');para.textContent=p.body||'';a.append(date,h,para);grid.append(a)})}const photos=data.filter(x=>x.kind==='photo'&&x.media_url);
+if(photos.length){
+  // सबैभन्दा नयाँ फोटो Home Page को मुख्य hero र मन्दिर परिचयमा पनि देखाउने
+  const latest=photos[0];
+  const safeUrl=latest.media_url;
+  const hero=document.querySelector('.hero');
+  if(hero)hero.style.backgroundImage='linear-gradient(90deg,rgba(8,17,29,.92),rgba(8,17,29,.65) 52%,rgba(8,17,29,.3)),url("'+safeUrl.replaceAll('"','%22')+'")';
+  const aboutPhoto=document.querySelector('.temple-photo');
+  if(aboutPhoto)aboutPhoto.style.backgroundImage='linear-gradient(0deg,#101b2b44,#101b2b00),url("'+safeUrl.replaceAll('"','%22')+'")';
+  // गृहपृष्ठमा पछिल्ला ५ फोटो
+  const homeGrid=document.getElementById('homePhotoGrid');
+  if(homeGrid){homeGrid.innerHTML='';photos.slice(0,5).forEach(p=>{const fig=document.createElement('figure');fig.className='home-photo-card';const img=document.createElement('img');img.src=p.media_url;img.alt=p.title||'पशुपति मन्दिरको फोटो';img.loading='lazy';const cap=document.createElement('figcaption');cap.textContent=p.title||'पशुपति मन्दिर';fig.append(img,cap);homeGrid.append(fig)})}
+  // मुख्य ग्यालरीमा प्रकाशित सबै फोटो
+  const g=document.querySelector('.gallery');if(g){g.innerHTML='';photos.forEach(p=>{const d=document.createElement('div');d.style.backgroundImage='url("'+p.media_url.replaceAll('"','%22')+'")';d.title=p.title;g.append(d)})}
+}}catch(e){console.warn('Dynamic temple content unavailable',e)}})();
   </script>
 </body>
 </html>
