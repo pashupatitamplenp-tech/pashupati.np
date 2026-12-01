@@ -72,20 +72,6 @@
     .home-photo-empty{grid-column:1/-1;text-align:center;color:#697386;padding:24px}
     @media(max-width:850px){.home-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(max-width:560px){.home-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-photo-card img{height:145px}}
-
-    .news-feed{display:grid;gap:18px;max-width:1000px;margin:0 auto}
-    .news-card{display:grid;grid-template-columns:minmax(190px,280px) 1fr;gap:20px;padding:16px;background:#fff;border:1px solid #eee5d6;border-radius:16px;box-shadow:0 8px 24px #47361b08}
-    .news-card img{width:100%;height:190px;object-fit:cover;border-radius:11px;display:block}
-    .news-card h3{margin:7px 0;color:#253247;font-size:19px}.news-card p{color:#687386;line-height:1.85;margin:7px 0;white-space:pre-wrap}
-    .news-date{font-size:12px;color:#94651e;font-weight:700}
-    .topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-    .topic-card{display:block;padding:22px;border-radius:15px;border:1px solid #eee5d6;background:#fff;color:#253247;text-decoration:none;box-shadow:0 8px 24px #47361b08}
-    .topic-card>span{font-size:30px}.topic-card h3{font-size:17px;margin:12px 0 7px}.topic-card p{color:#687386;line-height:1.8}.topic-card b{color:#94651e;font-size:13px}
-    .donor-table-wrap{overflow-x:auto;max-width:850px;margin:0 auto;background:#fff;border:1px solid #eee5d6;border-radius:14px}
-    .donor-table{width:100%;border-collapse:collapse;min-width:320px}.donor-table th,.donor-table td{padding:14px 18px;border-bottom:1px solid #eee5d6;text-align:left}
-    .donor-table th{background:#172840;color:#f7dfa6}.donor-table tr:last-child td{border-bottom:0}.donor-table td:first-child,.donor-table th:first-child{text-align:center;width:75px}
-    .donor-empty{text-align:center;color:#697386;padding:22px!important}
-    @media(max-width:700px){.topic-grid{grid-template-columns:1fr}.news-card{grid-template-columns:1fr}.news-card img{height:210px}}
   </style>
 </head>
 <body>
@@ -94,7 +80,7 @@
     <div class="container nav">
       <a class="brand" href="#home"><span class="seal">ॐ</span><span><strong>पशुपति मन्दिर धादिङ</strong><small>PASHUPATI TEMPLE · DHADING</small></span></a>
       <nav id="nav">
-        <a href="#home">गृहपृष्ठ</a><a href="#about">मन्दिर परिचय</a><a href="#services">धार्मिक सेवा</a><a href="#bhajan-live">भजन तथा Live</a><a href="#notices">सूचना</a><a href="#donors">दानदाता</a><a href="#gallery">ग्यालरी</a><a href="#contact">सम्पर्क</a>
+        <a href="#home">गृहपृष्ठ</a><a href="#services">धार्मिक सेवा</a><a href="#bhajan-live">भजन तथा Live</a><a href="#notices">सूचना</a><a href="#donors">दानदाता</a><a href="#gallery">ग्यालरी</a><a href="#contact">सम्पर्क</a>
         <a class="nav-cta" href="#contact">सम्पर्क गर्नुहोस्</a>
       </nav>
       <button class="menu" id="menu" aria-label="मेनु खोल्नुहोस्">☰</button>
@@ -104,29 +90,18 @@
   <main>
     <section class="hero" id="home">
       <div class="container"><div class="hero-content">
-        <div class="eyebrow">पवित्र आस्था · सनातन संस्कृति</div>
+        <div class="eyebrow">पवित्र आस्था, सनातन संस्कृति — ॐ नमः शिवाय</div>
         <h1>ॐ नमः शिवाय<br><span>पशुपति मन्दिर</span> धादिङ</h1>
         <p>आस्था, श्रद्धा र आध्यात्मिक शान्तिको पवित्र धाममा हार्दिक स्वागत छ। भगवान् पशुपतिनाथको कृपा र आशीर्वाद सबै भक्तजनमा रहिरहोस्।</p>
-        <div class="actions"><a class="btn btn-gold" href="#about">मन्दिरको परिचय</a><a class="btn btn-outline" href="#gallery">फोटोहरू हेर्नुहोस्</a></div>
+        <div class="actions"><a class="btn btn-gold" href="#services">धार्मिक सेवा</a><a class="btn btn-outline" href="#gallery">फोटोहरू हेर्नुहोस्</a></div>
         <div class="hero-note"><span>✦ धार्मिक तथा सांस्कृतिक धरोहर</span><span>✦ भक्तजनको साझा आस्थास्थल</span></div>
       </div></div>
     </section>
 
     <section class="section cream" id="homeLatestPhotos">
       <div class="container">
-        <div class="section-head"><div class="kicker">ताजा अपडेट</div><h2>मन्दिरका ताजा झलकहरू</h2><p>Admin बाट पोस्ट गरिएका नयाँ फोटो, शीर्षक र विवरण यहाँ समाचार पोर्टलको शैलीमा देखिनेछन्।</p></div>
-        <div class="news-feed" id="homePhotoGrid"><p class="home-photo-empty">नयाँ झलकहरू चाँडै यहाँ देखिनेछन्।</p></div>
-      </div>
-    </section>
-
-    <section class="section" id="faithAndHeritage">
-      <div class="container">
-        <div class="section-head"><div class="kicker">आस्था, संस्कृति र धरोहर</div><h2>थप जानकारी</h2><p>विस्तृत जानकारीका लागि सम्बन्धित विषय छान्नुहोस्।</p></div>
-        <div class="topic-grid">
-          <a class="topic-card" href="shiva-bhakta.html"><span>🕉️</span><h3>शिव, शिव भक्त तथा आस्थाहरू</h3><p>शिवभक्ति, भक्तजनका आस्था र अनुभवहरू।</p><b>थप पढ्नुहोस् →</b></a>
-          <a class="topic-card" href="dharmik-sanskriti.html"><span>🙏</span><h3>धार्मिक संस्कृति तथा परम्परा</h3><p>धार्मिक संस्कार, चाडपर्व र परम्पराहरू।</p><b>थप पढ्नुहोस् →</b></a>
-          <a class="topic-card" href="samudaya-dharohar.html"><span>🏛️</span><h3>समुदायको सम्झना तथा धरोहर</h3><p>समुदायको इतिहास, सम्झना र साझा धरोहर।</p><b>थप पढ्नुहोस् →</b></a>
-        </div>
+        <div class="section-head"><div class="kicker">नयाँ तस्बिरहरू</div><h2>मन्दिरका ताजा झलकहरू</h2><p>Admin बाट अपलोड गरिएका पछिल्ला फोटोहरू यहाँ स्वतः देखिनेछन्।</p></div>
+        <div class="home-photo-grid" id="homePhotoGrid"><p class="home-photo-empty">नयाँ फोटोहरू चाँडै यहाँ देखिनेछन्।</p></div>
       </div>
     </section>
 
@@ -136,18 +111,6 @@
           <div class="stat"><b>ॐ</b><small>शिवभक्ति र आस्था</small></div>
           <div class="stat"><b>🙏</b><small>धार्मिक तथा सांस्कृतिक परम्परा</small></div>
           <div class="stat"><b>🛕</b><small>समुदायको साझा धरोहर</small></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section cream" id="about">
-      <div class="container about-grid">
-        <div class="temple-photo"><div class="photo-tag">पशुपति मन्दिर · धादिङ</div></div>
-        <div class="about-copy">
-          <div class="kicker">मन्दिर परिचय</div><h2>श्रद्धा र संस्कृतिको पवित्र संगम</h2>
-          <p>धादिङ जिल्लाको नीलकण्ठ क्षेत्रमा अवस्थित पशुपति मन्दिर धार्मिक आस्था, सामाजिक एकता र सांस्कृतिक परम्परासँग जोडिएको पवित्र स्थल हो। यहाँ भक्तजनहरू भगवान् शिवको दर्शन, पूजा–आराधना तथा आध्यात्मिक शान्तिका लागि आउने गर्दछन्।</p>
-          <p>मन्दिरको संरक्षण, सरसफाइ, धार्मिक गतिविधि र परम्पराको निरन्तरतामा सबै भक्तजन तथा समुदायको सहभागिता महत्वपूर्ण छ।</p>
-          <a class="btn btn-gold" href="#contact">थप जानकारी</a>
         </div>
       </div>
     </section>
@@ -217,7 +180,7 @@
     <section class="section cream" id="donors">
       <div class="container">
         <div class="section-head"><div class="kicker">सेवा र सहयोग</div><h2>दानदाता तथा सहयोगीहरूको नामावली</h2><p>मन्दिरको संरक्षण, पूजा तथा धार्मिक गतिविधिमा सहयोग गर्नुहुने सम्पूर्ण दाताहरूप्रति हार्दिक धन्यवाद।</p></div>
-        <div class="donor-table-wrap"><table class="donor-table"><thead><tr><th>क्र.सं.</th><th>दानदाता / सहयोगीको नाम</th></tr></thead><tbody id="donorList"><tr><td colspan="2" class="donor-empty">दानदाताहरूको विवरण लोड हुँदैछ…</td></tr></tbody></table></div>
+        <div class="donor-wrap" id="donorList"><p style="text-align:center;color:#697386">दानदाताहरूको विवरण लोड हुँदैछ…</p></div>
       </div>
     </section>
 
@@ -235,14 +198,13 @@
         <div class="contact-wrap">
           <div class="contact-card"><h3>🛕 पशुपति मन्दिर धादिङ</h3>
             <div class="contact-line">📍 ठेगाना: नीलकण्ठ–१२, धादिङ, नेपाल</div>
-            <div class="contact-line">✉️ इमेल: आधिकारिक इमेल थप्नुहोस्</div>
+            <div class="contact-line">✉️ इमेल: pashupatitemple.np.np@gmail.com</div>
             <div class="contact-line">🕉️ धार्मिक तथा सांस्कृतिक स्थल</div>
             <p>सम्पर्क विवरण र दर्शन समय मन्दिर व्यवस्थापन समितिबाट पुष्टि भएपछि यहाँ अद्यावधिक गरिनेछ।</p>
           </div>
-          <div class="map-placeholder"><div><div style="font-size:42px">📍</div><strong>पशुपति मन्दिर, धादिङ</strong><p>यहाँ मन्दिरको सही Google Maps लिंक राख्नुहोस्।</p><a class="btn btn-gold" href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps खोल्नुहोस्</a></div></div>
-        </div>
+          </div>
       </div>
-    </section>
+    <div class="map-wrap" style="margin-top:28px;border:1px solid #e8bd67;border-radius:18px;overflow:hidden"><iframe title="पशुपति मन्दिरको नक्सा" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9971.870555936754!2d84.87086451545997!3d27.91459410674633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39952b0010adfca7%3A0xfed9f297e8db1bb7!2sPasupatinath%20Mandir%2C%20Sankosh%2C%20Dhadingbesi!5e0!3m2!1sen!2snp!4v1796052340749!5m2!1sen!2snp" width="100%" height="360" style="border:0;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div></section>
   </main>
   <footer><div class="container footer-inner"><span>© <span id="year"></span> पशुपति मन्दिर धादिङ। सर्वाधिकार सुरक्षित।</span><span>ॐ नमः शिवाय 🙏 · आधिकारिक वेबसाइट · <a href="admin.html" style="color:#e8bd67">Admin</a></span></div></footer>
   <a class="floating" href="#home" aria-label="माथि जानुहोस्">↑</a>
@@ -254,29 +216,21 @@
   </script>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script>
-  (async()=>{
-    const c=window.PASHUPATI_CONFIG||{};
-    if(!c.supabaseUrl?.startsWith('https://')||!c.supabaseAnonKey||c.supabaseAnonKey.includes('YOUR_')||!window.supabase)return;
-    try{
-      const db=window.supabase.createClient(c.supabaseUrl,c.supabaseAnonKey);
-      const [{data:posts,error:postError},{data:donors,error:donorError}]=await Promise.all([
-        db.from('temple_posts').select('*').eq('kind','photo').order('created_at',{ascending:false}),
-        db.from('temple_donors').select('name,created_at').order('created_at',{ascending:false})
-      ]);
-      if(!postError&&posts){
-        const feed=document.getElementById('homePhotoGrid');
-        if(feed){feed.innerHTML='';if(posts.length){posts.forEach(p=>{
-          const card=document.createElement('article');card.className='news-card';
-          if(p.media_url){const img=document.createElement('img');img.src=p.media_url;img.alt=p.title||'पशुपति मन्दिरको तस्बिर';img.loading='lazy';card.append(img)}
-          const content=document.createElement('div');const date=document.createElement('div');date.className='news-date';date.textContent=p.created_at?new Date(p.created_at).toLocaleDateString('ne-NP'):'ताजा झलक';
-          const title=document.createElement('h3');title.textContent=p.title||'पशुपति मन्दिरको ताजा झलक';const desc=document.createElement('p');desc.textContent=p.body||'';
-          content.append(date,title,desc);card.append(content);feed.append(card);
-        })}else{feed.innerHTML='<p class="home-photo-empty">नयाँ झलकहरू चाँडै यहाँ देखिनेछन्।</p>'}}
-        const gallery=document.querySelector('.gallery');if(gallery&&posts.length){gallery.innerHTML='';posts.forEach(p=>{if(!p.media_url)return;const item=document.createElement('div');item.style.backgroundImage='url("'+p.media_url.replaceAll('"','%22')+'")';item.title=p.title||'';gallery.append(item)})}
-      }
-      const donorBox=document.getElementById('donorList');
-      if(donorBox){donorBox.innerHTML='';if(!donorError&&donors&&donors.length){donors.forEach((d,i)=>{const row=document.createElement('tr');const num=document.createElement('td');num.textContent=String(i+1);const name=document.createElement('td');name.textContent=d.name||'—';row.append(num,name);donorBox.append(row)})}else{donorBox.innerHTML='<tr><td colspan="2" class="donor-empty">दानदाताको नामावली चाँडै अद्यावधिक गरिनेछ।</td></tr>'}}
-    }catch(e){console.warn('Dynamic temple content unavailable',e)}
-  })();  </script>
+  (async()=>{const c=window.PASHUPATI_CONFIG||{};if(!c.supabaseUrl?.startsWith('https://')||!c.supabaseAnonKey||c.supabaseAnonKey.includes('YOUR_')||!window.supabase)return;try{const db=window.supabase.createClient(c.supabaseUrl,c.supabaseAnonKey);const {data,error}=await db.from('temple_posts').select('*').order('created_at',{ascending:false});if(error||!data)return;const {data:donors, error:donorError}=await db.from('temple_donors').select('*').order('created_at',{ascending:false});const donorBox=document.getElementById('donorList');if(donorBox){donorBox.innerHTML='';if(!donorError&&donors&&donors.length){donors.forEach(d=>{const row=document.createElement('div');row.className='donor-row';const info=document.createElement('div');const name=document.createElement('strong');name.textContent=d.name;info.append(name);if(d.dedication){const note=document.createElement('small');note.textContent=d.dedication;info.append(note)}const amount=document.createElement('div');amount.className='donor-amount';amount.textContent=d.amount?('रु. '+Number(d.amount).toLocaleString('ne-NP')):'हार्दिक धन्यवाद';row.append(info,amount);donorBox.append(row)})}else{donorBox.innerHTML='<div class="donor-empty">दानदाता विवरण चाँडै अद्यावधिक गरिनेछ।</div>'}}const notices=data.filter(x=>x.kind==='notice'||x.kind==='event');if(notices.length){const grid=document.querySelector('#notices .notice-grid');grid.innerHTML='';notices.forEach(p=>{const a=document.createElement('article');a.className='notice';const date=document.createElement('span');date.className='date';date.textContent=p.kind==='event'?'कार्यक्रम':'मन्दिर सूचना';const h=document.createElement('h3');h.textContent=p.title;const para=document.createElement('p');para.textContent=p.body||'';a.append(date,h,para);grid.append(a)})}const photos=data.filter(x=>x.kind==='photo'&&x.media_url);
+if(photos.length){
+  // सबैभन्दा नयाँ फोटो Home Page को मुख्य hero र मन्दिर परिचयमा पनि देखाउने
+  const latest=photos[0];
+  const safeUrl=latest.media_url;
+  const hero=document.querySelector('.hero');
+  if(hero)hero.style.backgroundImage='linear-gradient(90deg,rgba(8,17,29,.92),rgba(8,17,29,.65) 52%,rgba(8,17,29,.3)),url("'+safeUrl.replaceAll('"','%22')+'")';
+  const aboutPhoto=document.querySelector('.temple-photo');
+  if(aboutPhoto)aboutPhoto.style.backgroundImage='linear-gradient(0deg,#101b2b44,#101b2b00),url("'+safeUrl.replaceAll('"','%22')+'")';
+  // गृहपृष्ठमा पछिल्ला ५ फोटो
+  const homeGrid=document.getElementById('homePhotoGrid');
+  if(homeGrid){homeGrid.innerHTML='';photos.slice(0,5).forEach(p=>{const fig=document.createElement('figure');fig.className='home-photo-card';const img=document.createElement('img');img.src=p.media_url;img.alt=p.title||'पशुपति मन्दिरको फोटो';img.loading='lazy';const cap=document.createElement('figcaption');cap.textContent=p.title||'पशुपति मन्दिर';fig.append(img,cap);homeGrid.append(fig)})}
+  // मुख्य ग्यालरीमा प्रकाशित सबै फोटो
+  const g=document.querySelector('.gallery');if(g){g.innerHTML='';photos.forEach(p=>{const d=document.createElement('div');d.style.backgroundImage='url("'+p.media_url.replaceAll('"','%22')+'")';d.title=p.title;g.append(d)})}
+}}catch(e){console.warn('Dynamic temple content unavailable',e)}})();
+  </script>
 </body>
 </html>
